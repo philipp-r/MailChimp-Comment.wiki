@@ -1,0 +1,1 @@
+_MailChimp Comment Plugin_ for WordPress by **Philipp**
